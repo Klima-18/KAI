@@ -1,0 +1,13 @@
+{
+  "name": "kai-cli",
+  "version": "1.0.0",
+  "description": "KAI: terminal AI assistant supporting Gemini, OpenAI-compatible APIs, and Ollama",
+  "type": "module",
+  "main": "kai.mjs",
+  "bin": {
+    "kai": "./kai.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
